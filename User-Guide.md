@@ -1,7 +1,3 @@
-![image](https://user-images.githubusercontent.com/25633486/195342735-c71f9405-27ef-4475-8d23-02d9afebe908.png)
-
-**RM Bot** ([@cron_telebot](https://t.me/cron_telebot)) is a Telegram bot that schedules recurring Telegram messages. :sparkles:
-
 ## Create a Recurring Message
 <img src="https://user-images.githubusercontent.com/25633486/195360849-3d771a12-7af4-45ae-96c2-a187c032f332.png" align="left" hspace="10" vspace="6">
 
