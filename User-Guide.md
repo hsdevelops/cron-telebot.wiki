@@ -32,9 +32,10 @@ The created recurring message will be sent to the same channel where the message
 ## Manage Created Messages
 Channel and private messages are to be managed in your private chat with [@cron_telebot](https://t.me/cron_telebot), while group messages are to be managed in their respective groups. RM bot supports viewing and deletion of messages:
 * `/list` — retrieve the list of created messages and their message details
+* `/edit` — edit a message
 * `/delete` — delete a message
 
-## Thank you for using RM bot 💕
+## Thank you for using Recurring Messages 💕
 
 Found a bug or want to request a new feature? Please contact the bot owner at [hs.develops.1@gmail.com](mailto:hs.develops.1@gmail.com).
 
