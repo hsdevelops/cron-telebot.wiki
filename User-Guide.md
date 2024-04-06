@@ -18,7 +18,7 @@ Then run the `/add` command to start the message creation process. Creating a re
 
 The created recurring message will be sent to the group where the message is created.
 
-### Channels (NEW!!)
+### Channels
 In your private chat with [@cron_telebot](https://t.me/cron_telebot), run the `/start` command and register your current timezone if you haven't done so. If you have done this before the bot will prompt you to `/add` a recurring message, you may ignore this as channels follow a different message creation process. 
 
 Add [@cron_telebot](https://t.me/cron_telebot) to the channel as an admin and allow it to _Change Channel Info_ and _Post Messages_.
